@@ -1,7 +1,7 @@
 {
-  "name": "wattapp-backend-models",
+  "name": "ev-charging-management-system",
   "version": "1.0.0",
-  "description": "Mongoose ODM models for WattApp EV Charging Station Management System",
+  "description": "A full-stack Electric Vehicle (EV) Charging Station Management System featuring a REST API, React frontend, and CLI client.",
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
